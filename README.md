@@ -1,120 +1,92 @@
 <div align="center">
 
-# 💫 Hi, I'm Jeni Patel
+# Hi, I'm Jeni Patel 👋
 
-### ☁️ Cloud & DevOps Engineer
+### AWS Cloud & DevOps Engineer | AI-assisted Infrastructure Operations | SRE
 
-**Building reliable, observable, and cost-efficient AWS infrastructure.**
+Building reliable AWS infrastructure, automating cloud operations, and exploring AI-powered infrastructure troubleshooting.
 
-5+ years designing and operating production-grade cloud systems — from VPC architecture to production incident response.
+**9+ years of overall IT experience across infrastructure, Linux, networking and cloud operations.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeni-patel-devops-engg)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://jenidevops.in/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pjeni3095@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jeni-patel-devops-engg) · [Portfolio](https://jenidevops.in/) · [GitHub](https://github.com/jenidevops30)
 
 </div>
 
 ---
 
-## 🚀 Production Highlight
+## 👨‍💻 About Me
 
-> Owned end-to-end AWS infrastructure for a high-traffic e-commerce platform:
-> **≥99.9% uptime · p95 latency cut 55% · EC2 spend reduced 30% · 3× traffic spike handled automatically**
->
-> → [Full case study + Terraform demo](https://github.com/jenidevops30/Shopify-Production-Infrastructure)
+I'm an AWS Cloud & DevOps Engineer focused on production infrastructure, cloud automation, operational reliability and infrastructure troubleshooting.
 
----
+My engineering interests include:
 
-## 🛠️ Tech Stack
+- Designing and operating AWS cloud infrastructure.
+- Automating infrastructure provisioning and configuration management.
+- Building reliable CI/CD pipelines and deployment workflows.
+- Improving observability, security and operational efficiency.
+- Developing AI-assisted tools for infrastructure diagnostics and DevOps operations.
 
-**Cloud & Infrastructure**
+I'm particularly interested in combining traditional infrastructure engineering with AI to improve how teams investigate incidents and operate cloud environments.
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+## ☁️ Technical Focus
 
-**AWS Services**
+**Cloud Infrastructure**
+- AWS EC2, VPC, ALB, NLB, Auto Scaling, Launch Templates
+- RDS, S3, CloudFront, IAM, Route 53
+- CloudWatch, Systems Manager, Lambda
+- Cloudflare, DigitalOcean
 
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazon-ec2&logoColor=white)
-![RDS](https://img.shields.io/badge/RDS-527FFF?style=flat-square&logo=amazon-rds&logoColor=white)
-![Route53](https://img.shields.io/badge/Route_53-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazon-cloudwatch&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white)
-![IAM](https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazon-aws&logoColor=white)
-![VPC](https://img.shields.io/badge/VPC-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
+**DevOps & Automation**
+- Terraform, Ansible
+- Jenkins, GitLab CI/CD, GitHub Actions
+- Docker, Docker Compose
+- Bash, Python
+- Linux administration and networking
 
-**Containers & Orchestration**
+**Observability & Reliability**
+- CloudWatch
+- Prometheus and Grafana
+- Infrastructure monitoring
+- Health checks and incident troubleshooting
+- Reliability and operational automation
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+**AI-assisted DevOps**
+- AI agents for infrastructure diagnostics
+- AWS infrastructure troubleshooting
+- Amazon Bedrock and agentic workflows
+- MCP-based infrastructure integrations
+- Human-approved remediation workflows
 
-**CI/CD**
+## 🚀 Featured Engineering Projects
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+| Project | Focus |
+|---|---|
+| [AWS Production Platform](https://github.com/jenidevops30/aws-production-platform) | Terraform, Ansible, AWS networking, ALB, Auto Scaling and infrastructure reliability |
+| [InfraBuddy](https://github.com/jenidevops30/infrabuddy) | AI-assisted AWS infrastructure troubleshooting |
+| [AWS Cost Optimization](https://github.com/jenidevops30/aws-cost-optimization) | Billing analysis, FinOps reporting and optimization investigation |
+| [Linux Automation Toolkit](https://github.com/jenidevops30/linux-automation-toolkit) | Linux health checks and Ansible-based server configuration |
+| [Shopify Production Infrastructure](https://github.com/jenidevops30/Shopify-Production-Infrastructure) | AWS infrastructure architecture and Terraform |
+| [DevOps Chatbot](https://github.com/jenidevops30/devops-chatbot) | AI-assisted DevOps application |
 
-**Observability**
+## 🤖 Current Engineering Interests
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F5A623?style=flat-square&logo=grafana&logoColor=white)
+- AI-assisted AWS incident investigation.
+- Infrastructure diagnostics using agents and MCP.
+- Self-healing infrastructure with controlled remediation.
+- Production-grade Kubernetes and platform engineering.
+- Cloud cost visibility and FinOps automation.
+- Observability and SRE practices.
 
-**Languages & Tools**
+## 🧭 Engineering Philosophy
 
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Observe → Diagnose → Validate → Remediate → Document → Prevent**
 
----
+I believe reliable infrastructure comes from good architecture, automation, measurable operational practices and continuous improvement.
 
-## 🔥 Featured Projects
+## 📫 Connect
 
-| | Project | What it demonstrates |
-|---|---|---|
-| 🏗️ | [Shopify-Production-Infrastructure](https://github.com/jenidevops30/Shopify-Production-Infrastructure) | Production AWS case study — ALB, Auto Scaling, RDS, CloudWatch + Terraform demo |
-| 💰 | [aws-cost-optimization](https://github.com/jenidevops30/aws-cost-optimization) | $813→$357/month via Graviton migration + RDS right-sizing. Verified with Cost Explorer |
-| 🤖 | [finops](https://github.com/jenidevops30/finops) | Enterprise FinOps platform — Python ML + Node.js API + React dashboard |
-| 🌐 | [Shopify-Production-Infrastructure/terraform](https://github.com/jenidevops30/Shopify-Production-Infrastructure/tree/main/terraform) | Production-style Terraform infra — VPC, ALB, ASG, RDS, CloudWatch |
-| 💬 | [devops-chatbot](https://github.com/jenidevops30/devops-chatbot) | Gemini AI DevOps assistant — React, Node.js, Docker, GitHub Actions CI/CD |
-| ⚙️ | [inframint-config-engine](https://github.com/jenidevops30/inframint-config-engine) | DevOps config generator — Next.js + Go + PostgreSQL |
-| 📊 | [aws-billing-dashboard](https://github.com/jenidevops30/aws-billing-dashboard) | Streamlit dashboard for AWS Cost Explorer data |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Jeni's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jenidevops30&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jenidevops30&layout=compact&theme=dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=jenidevops30&theme=dark&hide_border=true)
-
-</div>
-
----
-
-## 💡 How I Work
-
-```
-Observe → Diagnose → Fix → Document → Prevent
-```
-
-I don't just fix incidents — I write the runbook, tune the alarm, and close the gap that let it happen.
-
----
-
-<div align="center">
-
-*Open to DevOps · SRE · Cloud Infrastructure roles*
-*Especially e-commerce, retail, and high-traffic platforms*
-
-⭐ **If you find my projects useful, consider giving them a star!**
+- LinkedIn: https://www.linkedin.com/in/jeni-patel-devops-engg
+- Portfolio: https://jenidevops.in/
+- GitHub: https://github.com/jenidevops30
 
 </div>
