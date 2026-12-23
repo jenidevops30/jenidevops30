@@ -14,7 +14,7 @@ Building reliable AWS infrastructure, automating cloud operations, and exploring
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm an AWS Cloud & DevOps Engineer focused on production infrastructure, cloud automation, operational reliability and infrastructure troubleshooting.
 
@@ -26,38 +26,38 @@ My engineering interests include:
 - Improving observability, security and operational efficiency.
 - Developing AI-assisted tools for infrastructure diagnostics and DevOps operations.
 
-I'm particularly interested in combining traditional infrastructure engineering with AI to improve how teams investigate incidents and operate cloud environments.
+I'm particularly interested in combining infrastructure engineering with AI to improve how teams investigate incidents and operate cloud environments.
 
-## ☁️ Technical Focus
+## Technical Focus
 
 **Cloud Infrastructure**
-- AWS EC2, VPC, ALB, NLB, Auto Scaling, Launch Templates
-- RDS, S3, CloudFront, IAM, Route 53
-- CloudWatch, Systems Manager, Lambda
-- Cloudflare, DigitalOcean
+- AWS EC2, VPC, ALB, NLB, Auto Scaling and Launch Templates
+- RDS, S3, CloudFront, IAM, Route 53 and CloudWatch
+- AWS Systems Manager and Lambda
+- Cloudflare and DigitalOcean
 
 **DevOps & Automation**
-- Terraform, Ansible
-- Jenkins, GitLab CI/CD, GitHub Actions
-- Docker, Docker Compose
-- Bash, Python
+- Terraform and Ansible
+- Jenkins, GitLab CI/CD and GitHub Actions
+- Docker and Docker Compose
+- Bash and Python
 - Linux administration and networking
 
 **Observability & Reliability**
-- CloudWatch
+- Amazon CloudWatch
 - Prometheus and Grafana
-- Infrastructure monitoring
-- Health checks and incident troubleshooting
-- Reliability and operational automation
+- Infrastructure monitoring and health checks
+- Incident troubleshooting and operational automation
+- Reliability engineering practices
 
 **AI-assisted DevOps**
 - AI agents for infrastructure diagnostics
 - AWS infrastructure troubleshooting
 - Amazon Bedrock and agentic workflows
-- MCP-based infrastructure integrations
+- Model Context Protocol (MCP) integrations
 - Human-approved remediation workflows
 
-## 🚀 Featured Engineering Projects
+## Featured Engineering Projects
 
 | Project | Focus |
 |---|---|
@@ -68,7 +68,7 @@ I'm particularly interested in combining traditional infrastructure engineering 
 | [Shopify Production Infrastructure](https://github.com/jenidevops30/Shopify-Production-Infrastructure) | AWS infrastructure architecture and Terraform |
 | [DevOps Chatbot](https://github.com/jenidevops30/devops-chatbot) | AI-assisted DevOps application |
 
-## 🤖 Current Engineering Interests
+## Current Engineering Interests
 
 - AI-assisted AWS incident investigation.
 - Infrastructure diagnostics using agents and MCP.
@@ -77,16 +77,14 @@ I'm particularly interested in combining traditional infrastructure engineering 
 - Cloud cost visibility and FinOps automation.
 - Observability and SRE practices.
 
-## 🧭 Engineering Philosophy
+## Engineering Philosophy
 
 **Observe → Diagnose → Validate → Remediate → Document → Prevent**
 
-I believe reliable infrastructure comes from good architecture, automation, measurable operational practices and continuous improvement.
+I believe reliable infrastructure comes from sound architecture, automation, measurable operational practices and continuous improvement.
 
-## 📫 Connect
+## Connect
 
-- LinkedIn: https://www.linkedin.com/in/jeni-patel-devops-engg
-- Portfolio: https://jenidevops.in/
-- GitHub: https://github.com/jenidevops30
-
-</div>
+- LinkedIn: [Jeni Patel](https://www.linkedin.com/in/jeni-patel-devops-engg)
+- Portfolio: [jenidevops.in](https://jenidevops.in/)
+- GitHub: [jenidevops30](https://github.com/jenidevops30)
